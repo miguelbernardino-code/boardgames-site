@@ -1,12 +1,99 @@
 <!doctype html>
 <html lang="pt-PT">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BoardGames</title><link rel="stylesheet" href="estilo.css"></head>
-<body><main>
-<a class="marca" href="./">BoardGames</a>
-<h1>BoardGames</h1>
-<p class="sub">App para famílias gerirem a coleção de jogos de tabuleiro, escolherem o que jogar e registarem as partidas.</p>
-<div class="cartao"><a href="privacidade">Política de privacidade</a></div>
-<div class="cartao"><a href="termos">Termos de utilização</a></div>
-<div class="cartao"><a href="apagar-conta">Apagar a conta e os dados</a></div>
-<footer>Contacto: <a href="mailto:contact@mbeyondlabs.com">contact@mbeyondlabs.com</a></footer>
-</main></body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoardGames — a coleção de jogos da vossa família</title>
+<meta name="description" content="BoardGames é a app para famílias gerirem a coleção partilhada de jogos de tabuleiro, descobrirem o que jogar e registarem partidas.">
+<meta property="og:title" content="BoardGames">
+<meta property="og:description" content="A coleção de jogos de tabuleiro da vossa família, num só sítio.">
+<meta property="og:image" content="img/icone.png">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<header class="topo">
+  <a class="logo" href="./"><img src="img/icone.png" alt="" width="32" height="32">BoardGames</a>
+  <nav><a href="#funcionalidades">Funcionalidades</a><a href="#como-funciona">Como funciona</a><a href="#premium">Premium</a><a href="#faq">Perguntas</a></nav>
+</header>
+<main>
+<section class="heroi">
+  <div class="heroi-txt">
+    <p class="sobre">Para famílias e grupos de amigos</p>
+    <h1>A vossa mesa, sempre pronta.</h1>
+    <p class="lead">Reúnam a coleção de jogos de tabuleiro num só sítio, descubram o que jogar hoje e guardem a memória de cada partida.</p>
+    <div class="acoes">
+      <span class="botao botao-off" aria-disabled="true">Em breve na Google Play</span>
+      <a class="botao botao-sec" href="#funcionalidades">Ver funcionalidades</a>
+    </div>
+    <p class="nota">Atualmente em beta fechada com famílias.</p>
+  </div>
+  <div class="heroi-img">
+    <img class="tel t1" src="img/inicio.jpg" alt="Ecrã inicial da app com a coleção, sugestões para hoje e partidas recentes" width="390" height="844">
+    <img class="tel t2" src="img/colecao.jpg" alt="Coleção de jogos com ilustração por categoria" width="390" height="844">
+  </div>
+</section>
+
+<section id="funcionalidades" class="bloco">
+  <h2>Tudo o que a vossa mesa precisa</h2>
+  <div class="grelha">
+    <article class="cartao"><h3>Uma coleção partilhada</h3><p>Cada família tem a sua coleção. Todos os membros veem e atualizam os mesmos jogos, com número de jogadores, duração e categoria.</p></article>
+    <article class="cartao"><h3>O que jogar hoje?</h3><p>Digam quantos são e quanto tempo têm. A app sugere jogos da vossa coleção, destacando os que ainda não jogaram ou que não jogam há mais tempo.</p></article>
+    <article class="cartao"><h3>Registo de partidas</h3><p>Guardem quem jogou, quanto durou e quem ganhou. Incluem convidados, como a avó que só aparece ao domingo.</p></article>
+    <article class="cartao"><h3>Histórico e ranking</h3><p>Revejam as partidas de cada jogo ou de cada pessoa e acompanhem o ranking da família por participação ou por pontos.</p></article>
+    <article class="cartao"><h3>Convites para a família</h3><p>Convidem os membros por email. Cada família é privada: só quem foi convidado vê a coleção e as partidas.</p></article>
+    <article class="cartao"><h3>Evita duplicados</h3><p>Ao adicionar um jogo, a app avisa se já existe um igual ou parecido na coleção.</p></article>
+  </div>
+</section>
+
+<section class="bloco ecras">
+  <h2>Veja como é</h2>
+  <div class="carrossel">
+    <figure><img src="img/descobrir.jpg" alt="Ecrã Descobrir com jogos sugeridos" width="390" height="844"><figcaption>Descobrir: jogos para este momento</figcaption></figure>
+    <figure><img src="img/jogo.jpg" alt="Ecrã de um jogo com foto e estatísticas" width="390" height="844"><figcaption>Ficha do jogo e estatísticas</figcaption></figure>
+    <figure><img src="img/historico.jpg" alt="Histórico com ranking da família" width="390" height="844"><figcaption>Histórico e ranking</figcaption></figure>
+  </div>
+</section>
+
+<section id="como-funciona" class="bloco">
+  <h2>Como funciona</h2>
+  <ol class="passos">
+    <li><strong>Criem a família.</strong> Uma pessoa cria a conta e a família, e convida os outros por email.</li>
+    <li><strong>Juntem os jogos.</strong> Adicionem os jogos da estante, à mão ou, no Premium, fotografando a prateleira.</li>
+    <li><strong>Escolham e joguem.</strong> Usem «Descobrir» para decidir o que jogar.</li>
+    <li><strong>Guardem a partida.</strong> Registem o resultado e vejam o histórico crescer.</li>
+  </ol>
+</section>
+
+<section id="premium" class="bloco premium">
+  <p class="sobre">Premium</p>
+  <h2>Mais ferramentas para a vossa coleção</h2>
+  <p class="intro">O essencial é gratuito e sem anúncios. O Premium é da família inteira e desbloqueia:</p>
+  <ul class="vantagens">
+    <li><strong>Adicionar jogos por foto, com IA.</strong> Fotografem a prateleira e a app lê os nomes. Vocês confirmam tudo antes de guardar.</li>
+    <li><strong>Ranking por jogo e tendências.</strong> Vejam quem ganha mais em cada jogo e como cada jogador evolui.</li>
+    <li><strong>Folhas de pontuação.</strong> Pontuação por rondas ou categorias, para jogos como o UNO ou o 7 Wonders.</li>
+    <li><strong>Foto própria de cada jogo.</strong> A foto da vossa caixa em vez da ilustração da categoria.</li>
+    <li><strong>Número de jogos sem limite.</strong> Acrescentem todos os jogos da família à coleção.</li>
+  </ul>
+  <p class="gratis">Continua gratuito: coleção até 30 jogos, registo de partidas, ranking da família, histórico e convites. E há mais ferramentas a caminho.</p>
+</section>
+
+<section id="faq" class="bloco">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Em que dispositivos está disponível?</summary><p>Está em beta fechada em Android. A publicação na Google Play está em preparação.</p></details>
+  <details><summary>Funciona sem internet?</summary><p>Não. Os dados ficam guardados online, para que toda a família veja sempre a mesma coleção atualizada.</p></details>
+  <details><summary>Os nossos dados são privados?</summary><p>Sim. Cada família só vê os seus próprios dados.</p></details>
+  <details><summary>Posso apagar a conta?</summary><p>Sim, a qualquer momento, na própria app.</p></details>
+  <details><summary>Quanto custa?</summary><p>A app é gratuita, sem anúncios. O Premium é opcional e as condições são mostradas na app antes de qualquer compra. Famílias maiores (até 12 membros, em vez de 6) também ficam no Premium.</p></details>
+  <details><summary>Está disponível noutras línguas?</summary><p>A app está em português e tem também tradução para inglês e espanhol.</p></details>
+</section>
+</main>
+<footer class="rodape">
+  <div>
+    <strong>BoardGames</strong>
+    <p>Contacto: <a href="mailto:contact@mbeyondlabs.com">contact@mbeyondlabs.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
