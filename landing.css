@@ -46,3 +46,11 @@ details p{margin:8px 0 0;color:var(--muted)}
 .vantagens{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .vantagens li{background:rgba(255,254,250,.7);border-radius:16px;padding:16px 18px}
 .gratis{font-size:.95rem;color:#2c3a2c}
+.idioma{font-size:.9rem;color:var(--muted)}.idioma a{text-decoration:none}.idioma strong{color:var(--ink)}
+@media(max-width:760px){.topo .idioma{margin-left:auto}}
+.gratis-bloco{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 22px;margin-top:8px}
+.gratis-bloco h3{margin:0 0 4px}.gratis-bloco p{margin:0 0 10px}
+.gratis-bloco ul{list-style:none;padding:0;margin:0 0 10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 20px}
+.gratis-bloco li{padding-left:22px;position:relative}
+.gratis-bloco li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.gratis-bloco .gratis{margin:0}
